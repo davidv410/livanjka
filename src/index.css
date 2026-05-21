@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import "tailwindcss";
+
+body {
+    background-image: url("/grunge-paper-background.jpg");
+    background-size: cover;
+}
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif; 
+  --font-cormorant: "Cormorant Garamond", sans-serif;
+}
+
+@layer utilities {
+  .image-fluid {
+    width: clamp(200px, 50vw, 680px);
+    height: clamp(440px, 60vw, 800px);
+  }
+}

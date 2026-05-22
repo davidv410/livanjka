@@ -1,5 +1,6 @@
 import { FaCaretDown } from "react-icons/fa";
 import { useState } from "react";
+import logo from '../../../src/assets/logo.png'
 
 const Header = () => {
 
@@ -28,7 +29,9 @@ return(
 
       <div className="flex justify-between h-20 items-center  font-bebas text-2xl relative w-[80vw]">
 
-        <div className=""><img src="/logo.png" className="w-25 h-auto" /></div>
+        <div className="">
+          <img src={logo} className="w-25 h-auto" />
+        </div>
 
         <div>
           <nav>

@@ -7,7 +7,7 @@ const Homepage = () => {
     return (
         <>
         <div className="
-        absolute 
+        fixed 
         inset-0 
         bg-[radial-gradient(circle,transparent_75%,rgba(0,0,0,.8)_100%)] 
         pointer-events-none
@@ -516,7 +516,7 @@ const Homepage = () => {
         
         w-[clamp(100px,100vw,500px)]
         h-200
-        top-0
+        -top-8
 
         bg-contain 
         bg-no-repeat 
@@ -569,7 +569,10 @@ const Homepage = () => {
             bg-[url(/wildaletwo.png)] 
             sm:filter-[drop-shadow(-30px_30px_10px_rgba(0,0,0,.6))_drop-shadow(-30px_30px_50px_rgba(0,0,0,0.9))]
             filter-[drop-shadow(-20px_20px_10px_rgba(0,0,0,.6))_drop-shadow(-20px_20px_10px_rgba(0,0,0,0.2))]
-            z-5">
+            z-5
+            sm:m-0
+            max-[400px]:mt-[-10vw]
+            ">
             </div>
 
         </div>

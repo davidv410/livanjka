@@ -16,7 +16,7 @@ Error generating stack: `+e.message+`
             bg-center\r
             bottom-0\r
             `,style:{maskImage:`linear-gradient(to left, transparent, black 15%, black 95%, transparent)`}}),(0,D.jsxs)(`div`,{className:`flex justify-between h-20 items-center  font-bebas text-2xl relative w-[80vw]`,children:[(0,D.jsx)(`div`,{className:``,children:(0,D.jsx)(`img`,{src:T,className:`w-25 h-auto`})}),(0,D.jsx)(`div`,{children:(0,D.jsxs)(`nav`,{children:[(0,D.jsxs)(`ul`,{className:`max-[980px]:hidden flex text-[rgb(40,40,40)]`,children:[(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`PIVA`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`NAŠA PRIČA`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`PIVNICA`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`PROIZVODI`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`KONTAKT`})]}),e&&(0,D.jsxs)(`ul`,{className:`md:hidden absolute top-20 left-0 w-full bg-black text-white flex flex-col items-center py-5`,children:[(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`PIVA`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`NAŠA PRIČA`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`PIVNICA`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`PROIZVODI`}),(0,D.jsx)(`li`,{className:`mx-5 cursor-pointer`,children:`KONTAKT`})]})]})}),(0,D.jsxs)(`div`,{className:`flex`,children:[(0,D.jsx)(`button`,{className:`md:hidden text-xl cursor-pointer mx-2`,onClick:()=>n(),children:` ☰ `}),(0,D.jsxs)(`button`,{className:`cursor-pointer flex items-center text-[rgb(240,163,5)]`,children:[(0,D.jsx)(`span`,{children:`HR`}),(0,D.jsx)(ue,{})]})]})]})]})})};function fe(e){return oe({tag:`svg`,attr:{fill:`none`,viewBox:`0 0 24 24`,strokeWidth:`2`,stroke:`currentColor`,"aria-hidden":`true`},child:[{tag:`path`,attr:{strokeLinecap:`round`,strokeLinejoin:`round`,d:`M17 8l4 4m0 0l-4 4m4-4H3`},child:[]}]})(e)}var pe=()=>(0,D.jsxs)(D.Fragment,{children:[(0,D.jsx)(`div`,{className:`\r
-        absolute \r
+        fixed \r
         inset-0 \r
         bg-[radial-gradient(circle,transparent_75%,rgba(0,0,0,.8)_100%)] \r
         pointer-events-none\r
@@ -391,7 +391,7 @@ Error generating stack: `+e.message+`
         \r
         w-[clamp(100px,100vw,500px)]\r
         h-200\r
-        top-0\r
+        -top-8\r
 \r
         bg-contain \r
         bg-no-repeat \r
@@ -437,7 +437,10 @@ Error generating stack: `+e.message+`
             bg-[url(/wildaletwo.png)] \r
             sm:filter-[drop-shadow(-30px_30px_10px_rgba(0,0,0,.6))_drop-shadow(-30px_30px_50px_rgba(0,0,0,0.9))]\r
             filter-[drop-shadow(-20px_20px_10px_rgba(0,0,0,.6))_drop-shadow(-20px_20px_10px_rgba(0,0,0,0.2))]\r
-            z-5`})}),(0,D.jsx)(`div`,{className:`flex justify-center items-center`,children:(0,D.jsx)(`div`,{className:`\r
+            z-5\r
+            sm:m-0\r
+            max-[400px]:mt-[-10vw]\r
+            `})}),(0,D.jsx)(`div`,{className:`flex justify-center items-center`,children:(0,D.jsx)(`div`,{className:`\r
             image-fluid\r
             hidden md:block\r
             \r
